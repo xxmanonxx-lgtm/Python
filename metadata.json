@@ -1,0 +1,6 @@
+{
+  "name": "Crisis Tail-Risk & Volatility Shield Optimizer",
+  "description": "Quantitative portfolio optimization, empirical yfinance data verification, and stress-testing workbench for a $1M+ high-net-worth liquid growth portfolio across SPY, TLT, GLD, and DBMF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
